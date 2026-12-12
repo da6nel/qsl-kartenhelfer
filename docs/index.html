@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QSL-Kartenhelfer – Papier-QSL einfach verwalten | DARC-OV Freiberg S55</title>
+<meta name="description" content="Kostenloses Programm für Windows, Mac und Linux für Mitglieder des DARC-Ortsverbands Freiberg (S55): Papier-QSL-Karten erfassen, offene Antworten im Blick behalten und Etiketten drucken. Beta-Tester gesucht.">
+<meta name="author" content="Daniel Gappel, DA6NEL">
+<meta property="og:title" content="QSL-Kartenhelfer – Papier-QSL einfach verwalten | DARC-OV Freiberg S55">
+<meta property="og:description" content="Kostenloses Programm für Windows, Mac und Linux für Mitglieder des DARC-Ortsverbands Freiberg (S55): Papier-QSL-Karten erfassen, offene Antworten im Blick behalten und Etiketten drucken. Beta-Tester gesucht.">
+<meta property="og:image" content="img/hero-eingang.jpg">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(fonts/inter-500.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-600.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(fonts/inter-700.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:500;font-display:swap;src:url(fonts/jetbrains-mono-500.woff2) format("woff2")}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f6f7f9}
+a{color:#2f6fbf}a:hover{color:#1f5499}
+h1,h2,h3,p{margin:0}
+img{max-width:100%;height:auto}
+section[id],div[id]{scroll-margin-top:16px}
+a:focus-visible{outline:2px solid #2f6fbf;outline-offset:2px}
+@media (max-width:640px){h1{font-size:32px!important}}
+</style>
+</head>
+<body>
+<div style="font-family:Inter,system-ui,sans-serif;color:#1f2933;background:#f6f7f9;min-height:100vh">
+
+  <header style="background:#ffffff;border-bottom:1px solid #e6e9ee">
+    <div style="max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+      <img src="img/icon.png" width="256" height="256" alt="" style="width:36px;height:36px">
+      <div style="font-weight:600;font-size:16px">QSL-Kartenhelfer</div>
+      <span style="font-size:12px;color:#3d4753;background:#edf3fb;border-radius:999px;padding:3px 10px">DARC-OV S55</span>
+      <div style="flex:1"></div>
+      <nav aria-label="Seitenbereiche" style="display:flex;gap:20px;flex-wrap:wrap;font-size:14px">
+        <a href="#ablauf" style="text-decoration:none;color:#3d4753">So geht’s</a>
+        <a href="#funktionen" style="text-decoration:none;color:#3d4753">Funktionen</a>
+        <a href="#fragen" style="text-decoration:none;color:#3d4753">Fragen</a>
+        <a href="anleitung.html" style="text-decoration:none;color:#3d4753">Ausführliche Anleitung</a>
+        <a href="https://github.com/da6nel/qsl-kartenhelfer/releases/latest" style="text-decoration:none;color:#3d4753">Download</a>
+        <a href="#beta" style="text-decoration:none;color:#1f5499;font-weight:600">Beta-Tester werden</a>
+      <a href="handbuch/QSL-Kartenhelfer-Handbuch.pdf" style="text-decoration:none;color:#3d4753">Handbuch (PDF)</a></nav>
+    </div>
+  </header>
+
+  <section style="max-width:1120px;margin:0 auto;padding:64px 24px 40px;display:flex;gap:48px;align-items:center;flex-wrap:wrap">
+    <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:20px;min-width:0">
+      <span style="align-self:flex-start;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#8a4b00;background:#fff4e0;border:1px solid #f1dcb3;border-radius:999px;padding:4px 12px">BETA · VERSION 1.4.5</span>
+      <h1 style="font-size:46px;line-height:1.1;font-weight:700;letter-spacing:-.02em">Papier-QSL-Karten endlich im Griff.</h1>
+      <p style="font-size:18px;line-height:1.6;color:#4a5561">Ein kleines Programm für Windows, Mac und Linux, entwickelt im Ortsverband Freiberg (S55) und für Mitglieder kostenlos: Es zeigt dir, welche Karten angekommen sind, welche du noch beantworten musst – und druckt die Etiketten für die Kartenrückseite gleich mit.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
+        <a href="#beta" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:#2f6fbf;color:#ffffff;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px">Jetzt als Beta-Tester melden</a>
+        <a href="https://github.com/da6nel/qsl-kartenhelfer/releases/latest" style="display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#ffffff;color:#1f5499;border:1px solid #2f6fbf;border-radius:8px;text-decoration:none;font-size:15px;font-weight:500">Download für Beta-Tester</a>
+        <a href="#ablauf" style="display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#ffffff;color:#3d4753;border:1px solid #d6dbe1;border-radius:8px;text-decoration:none;font-size:15px">So funktioniert’s</a>
+      </div>
+      <div style="display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;color:#4a5561;margin-top:4px">
+        <span>✓ Für OV-Mitglieder kostenlos</span><span>✓ Windows, Mac &amp; Linux</span><span>✓ Läuft ohne Internet</span><span>✓ Dein Logbuch bleibt unverändert</span>
+      </div>
+    </div>
+    <div style="flex:1 1 480px;min-width:0">
+      <img src="img/hero-eingang.jpg" width="1280" height="800" alt="Eingang „Karte erhalten“ im QSL-Kartenhelfer: Rufzeichen SP9XX eingegeben, darunter alle Verbindungen aus dem Logbuch zum Anhaken" style="width:100%;display:block;border-radius:12px;border:1px solid #dfe3e8;box-shadow:0 18px 50px rgba(31,41,51,.12)">
+    </div>
+  </section>
+
+  <section aria-label="Neu in Version 1.4.0" style="max-width:1120px;margin:0 auto;padding:0 24px 16px">
+    <div style="background:#ffffff;border:1px solid #f1dcb3;border-left:4px solid #c77a12;border-radius:12px;padding:20px 24px;display:flex;gap:12px 32px;flex-wrap:wrap;align-items:flex-start">
+      <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px;min-width:0">
+        <span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#a5610c">UPDATE · 28.–30.11.2026</span>
+        <h2 style="font-size:20px;font-weight:700">Neu in Version 1.4.0 – 1.4.5</h2>
+        <p style="font-size:14px;line-height:1.6;color:#4a5561">Einfach über die alte Version installieren – Lizenz und Daten bleiben erhalten. <a href="anleitung.html#update">So geht das Update</a></p>
+      </div>
+      <ul style="flex:2 1 460px;margin:0;padding-left:20px;font-size:14.5px;line-height:1.75;color:#3d4753">
+        <li><b>1.4.3/1.4.4 – Linux:</b> AppImage startet unter Wayland wieder zuverlässig (FUSE-Meldung behoben), das Fenster erscheint gleich beim ersten Start</li><li><b>1.4.5 – Karten selbst drucken:</b> neu „Einzug in den Drucker“ – die PDF lässt sich hochkant (90 × 140 mm) erstellen, für Drucker, die Karten nur längs einziehen</li>
+        <li><b>1.4.2 – Statistik:</b> Ausgang und Eingang eines Monats anklicken und sehen, an wen bzw. von wem Karten gingen · <b>Top 10</b> der weitesten Karten · Linux-Hinweis zu FUSE 2</li>
+        <li><b>Nach DARC-Vorgabe:</b> Empfängerrufzeichen rechts oben, unten 1 cm frei für das QSL-Büro – auf Karte und Etiketten. <b>1.4.1:</b> Rückseite mit den gerahmten Feldern „To Amateur Radio Station:“ und „Via:“ wie beim DARC QSL-Service</li>
+        <li><b>Karten selbst drucken</b> (Rückseite oder ganze Karte) und <b>Umschläge</b> für den Direktversand</li>
+        <li><b>Büro-Sendung</b> auf einmal erfassen · Etiketten in <b>Büro-Sortierung</b></li>
+        <li><b>Digitale Karte direkt versenden</b> – mit DARC-Einstellungen, auf Wunsch Kopie in „Gesendet“</li>
+        <li><b>Zusätzliche Sicherung</b> auf USB-Stick oder Cloud-Ordner · <b>Fehlerbericht</b> per Klick</li>
+      </ul>
+      <a href="anleitung.html#inhalt" style="align-self:center;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #c77a12;color:#8a4b00;border-radius:8px;text-decoration:none;font-weight:500;font-size:14.5px">Neue Funktionen im Detail</a>
+    </div>
+  </section>
+
+  <section aria-label="Neu in Version 1.3.3" style="max-width:1120px;margin:0 auto;padding:0 24px 12px">
+    <div style="background:#ffffff;border:1px solid #cfe4c8;border-left:4px solid #1b7a3a;border-radius:12px;padding:14px 24px;display:flex;gap:8px 24px;flex-wrap:wrap;align-items:center">
+      <span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#1b7a3a">UPDATE · 28.11.2026</span>
+      <h2 style="font-size:17px;font-weight:700">Version 1.3.3 – Fehlerbehebung</h2>
+      <p style="flex:1 1 420px;font-size:14px;line-height:1.6;color:#4a5561">Unter Linux (vor allem mit Wayland) lief das Programm nach dem Beenden manchmal unsichtbar weiter und ließ sich erst nach einem Neustart des Computers wieder öffnen – mit 1.3.2 behoben, für die AppImage mit 1.3.3. Seit 1.3.1 läuft das Programm außerdem nur noch einmal gleichzeitig. Linux-Nutzer bitte unbedingt aktualisieren.</p>
+      <a href="anleitung.html#update" style="display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid #1b7a3a;color:#1b6a33;border-radius:8px;text-decoration:none;font-weight:500;font-size:14px">So geht das Update</a>
+    </div>
+  </section>
+
+  <section aria-label="Neu in Version 1.3.0" style="max-width:1120px;margin:0 auto;padding:0 24px 16px">
+    <div style="background:#ffffff;border:1px solid #dcd3f1;border-left:4px solid #5b3fa8;border-radius:12px;padding:20px 24px;display:flex;gap:12px 32px;flex-wrap:wrap;align-items:flex-start">
+      <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px;min-width:0">
+        <span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#5b3fa8">UPDATE · 27.11.2026</span>
+        <h2 style="font-size:20px;font-weight:700">Neu in Version 1.3.0</h2>
+        <p style="font-size:14px;line-height:1.6;color:#4a5561">Einfach über die alte Version installieren – Lizenz und Daten bleiben erhalten. <a href="anleitung.html#update">So geht das Update</a></p>
+      </div>
+      <ul style="flex:2 1 460px;margin:0;padding-left:20px;font-size:14.5px;line-height:1.75;color:#3d4753">
+        <li><b>Neue Startseite</b> im Arbeitsablauf: <span style="color:#1b7a3a;font-weight:600">Eingang</span> → <span style="color:#2f6fbf;font-weight:600">Ausgang</span> → <span style="color:#5b3fa8;font-weight:600">Statistik</span>, darunter das Logbuch</li>
+        <li><b>Statistik:</b> verschickte und erhaltene Karten nach Monaten – z. B. „November 2026 (65)“, aufklappbar nach Papier per Büro, direkt und Digital</li>
+        <li><b>Rufzeichen suchen:</b> neuer Filter nach Versandweg – Direktversand am Kartenstapel gegenprüfen und abhaken</li>
+        <li><b>Einstellungen</b> mit Reitern, jetzt auch für Lizenz &amp; Rufzeichen · getrennt unten in der Seitenleiste</li>
+      </ul>
+      <a href="anleitung.html#start" style="align-self:center;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #5b3fa8;color:#4a2f96;border-radius:8px;text-decoration:none;font-weight:500;font-size:14.5px">Neue Funktionen im Detail</a>
+    </div>
+  </section>
+
+  <section aria-label="Neu in Version 1.2.0" style="max-width:1120px;margin:0 auto;padding:0 24px 28px">
+    <div style="background:#ffffff;border:1px solid #e6e9ee;border-left:4px solid #c3c9d1;border-radius:12px;padding:16px 24px;display:flex;gap:12px 32px;flex-wrap:wrap;align-items:flex-start">
+      <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px;min-width:0">
+        <span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#5f6b7a">UPDATE · 26.11.2026</span>
+        <h2 style="font-size:17px;font-weight:600">Neu in Version 1.2.0</h2>
+        
+      </div>
+      <ul style="flex:2 1 460px;margin:0;padding-left:20px;font-size:14.5px;line-height:1.75;color:#3d4753">
+        <li><b>Eingang und Ausgang klar getrennt</b> – <span style="color:#1b7a3a;font-weight:600">grün</span> was ankommt, <span style="color:#2f6fbf;font-weight:600">blau</span> was du verschickst</li>
+        <li><b>Postausgang:</b> pro Station Papier oder Digital wählen, beide Wege sauber getrennt</li>
+        <li><b>Digitale Karte in 3 Schritten</b> – prüfen, ansehen, per E-Mail senden; mehrere Stationen nacheinander</li>
+        <li><b>„Karte verschicken …“</b> direkt aus der Rufzeichen-Suche</li>
+        <li>Kartengestaltung jetzt unter Einstellungen · Top 10 nur aus Papierkarten</li>
+      </ul>
+      
+    </div>
+  </section>
+
+  <section aria-label="Vorteile" style="max-width:1120px;margin:0 auto;padding:24px 24px 56px;display:flex;gap:18px;flex-wrap:wrap">
+    <div style="flex:1 1 280px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px">
+      <h3 style="font-size:17px;font-weight:600">Büro-Stapel in Minuten erfasst</h3>
+      <p style="font-size:14.5px;line-height:1.6;color:#4a5561">Rufzeichen tippen, Enter, passende Verbindung anhaken, Enter. Nächste Karte. Das Programm findet die QSOs in deinem Log – auch mit /P oder /M.</p>
+    </div>
+    <div style="flex:1 1 280px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px">
+      <h3 style="font-size:17px;font-weight:600">Keine Antwortkarte mehr vergessen</h3>
+      <p style="font-size:14.5px;line-height:1.6;color:#4a5561">Jede eingegangene Karte landet automatisch im „Postausgang“. Dort siehst du jederzeit, wem du noch eine Karte schuldest.</p>
+    </div>
+    <div style="flex:1 1 280px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px">
+      <h3 style="font-size:17px;font-weight:600">Etiketten statt Handschrift</h3>
+      <p style="font-size:14.5px;line-height:1.6;color:#4a5561">Datum, UTC, Frequenz, Band, Mode und Rapport kommen sauber gedruckt auf ein Etikett – mehrere QSOs mit derselben Station zusammengefasst.</p>
+    </div>
+  </section>
+
+  <section id="ablauf" style="background:#ffffff;border-top:1px solid #e6e9ee;border-bottom:1px solid #e6e9ee">
+    <div style="max-width:1120px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:36px">
+      <div style="display:flex;flex-direction:column;gap:10px;max-width:680px">
+        <span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#2f6fbf">SO GEHT’S</span>
+        <h2 style="font-size:32px;font-weight:700;letter-spacing:-.01em">Vier Schritte vom Kartenstapel zum Briefkasten</h2>
+      </div>
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:8px">
+          <span style="width:36px;height:36px;border-radius:50%;background:#edf3fb;color:#1f5499;font-weight:700;display:flex;align-items:center;justify-content:center">1</span>
+          <h3 style="font-size:16px;font-weight:600">Logbuch laden</h3>
+          <p style="font-size:14px;line-height:1.6;color:#4a5561">ADIF-Datei aus HamOffice, Nexus, Log4OM, WSJT-X oder jedem anderen Logprogramm wählen. Sie wird nur gelesen.</p>
+        </div>
+        <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:8px">
+          <span style="width:36px;height:36px;border-radius:50%;background:#edf3fb;color:#1f5499;font-weight:700;display:flex;align-items:center;justify-content:center">2</span>
+          <h3 style="font-size:16px;font-weight:600">Karten eintragen</h3>
+          <p style="font-size:14px;line-height:1.6;color:#4a5561">Im grünen Eingang Karte für Karte erfassen – per Büro, direkt oder digital, mit Eingangsdatum.</p>
+        </div>
+        <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:8px">
+          <span style="width:36px;height:36px;border-radius:50%;background:#edf3fb;color:#1f5499;font-weight:700;display:flex;align-items:center;justify-content:center">3</span>
+          <h3 style="font-size:16px;font-weight:600">Etiketten drucken</h3>
+          <p style="font-size:14px;line-height:1.6;color:#4a5561">Im blauen Postausgang pro Station Papier oder Digital wählen und die Papierkarten als PDF auf einen A4-Etikettenbogen drucken.</p>
+        </div>
+        <div style="flex:1 1 220px;display:flex;flex-direction:column;gap:8px">
+          <span style="width:36px;height:36px;border-radius:50%;background:#edf3fb;color:#1f5499;font-weight:700;display:flex;align-items:center;justify-content:center">4</span>
+          <h3 style="font-size:16px;font-weight:600">Aufkleben, abhaken</h3>
+          <p style="font-size:14px;line-height:1.6;color:#4a5561">Karten bekleben, mit einem Klick als verschickt eintragen – fertig. In der Statistik siehst du danach, was im Monat rein- und rausging.</p>
+        </div>
+      </div>
+      <img src="img/hero-postausgang.jpg" width="1280" height="800" alt="Bildschirm „Postausgang“ mit der Wahl Papier oder Digital pro Station und den beiden Fächern, Via-Feld für den QSL-Manager und Druckeinstellungen" style="width:100%;display:block;border-radius:12px;border:1px solid #dfe3e8;box-shadow:0 18px 50px rgba(31,41,51,.10)">
+    </div>
+  </section>
+
+  <section style="max-width:1120px;margin:0 auto;padding:64px 24px;display:flex;gap:48px;align-items:center;flex-wrap:wrap">
+    <div style="flex:1 1 340px;display:flex;flex-direction:column;gap:14px;min-width:0">
+      <span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#2f6fbf">DIE ETIKETTEN</span>
+      <h2 style="font-size:32px;font-weight:700;letter-spacing:-.01em">Fertig für die Kartenrückseite</h2>
+      <p style="font-size:15.5px;line-height:1.65;color:#4a5561">„TO RADIO“, Rufzeichen und – falls nötig – der QSL-Manager („via IZ8CCW“), damit das Büro richtig sortiert. Darunter die QSO-Daten, dein Rufzeichen mit Locator und DOK, „PSE QSL“ oder „TNX QSL“ wird automatisch angekreuzt.</p>
+      <p style="font-size:15.5px;line-height:1.65;color:#4a5561">Passende Bögen: Avery Zweckform 3424 (105 × 48 mm), 3475 (70 × 36 mm) oder L7163. Angebrochene Bögen kannst du weiterverwenden.</p>
+    </div>
+    <div style="flex:1 1 520px;min-width:0;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:16px">
+      <img src="img/etiketten.jpg" width="2480" height="1134" alt="Vier gedruckte QSL-Etiketten, unter anderem „TO RADIO 3B8CF via IZ8CCW“ mit vier Verbindungen" style="width:100%;display:block">
+    </div>
+  </section>
+
+  <section id="funktionen" style="background:#ffffff;border-top:1px solid #e6e9ee;border-bottom:1px solid #e6e9ee">
+    <div style="max-width:1120px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:32px">
+      <div style="display:flex;flex-direction:column;gap:10px;max-width:680px">
+        <span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#2f6fbf">WAS NOCH DRIN STECKT</span>
+        <h2 style="font-size:32px;font-weight:700;letter-spacing:-.01em">Durchdacht für den Funkalltag</h2>
+      </div>
+      <div style="display:flex;gap:28px 36px;flex-wrap:wrap">
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Deine Häkchen bleiben erhalten</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Neue ADIF-Datei geladen? Alle Einträge werden automatisch wieder zugeordnet. Vorher legt das Programm eine Sicherung an.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Papier klar getrennt von digital</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">LoTW und eQSL siehst du zur Info – gezählt wird nur, was wirklich als Karte unterwegs ist.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Rufzeichen-Suche mit Notizen</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Alle QSOs mit einer Station auf einen Blick, Einträge korrigieren, Karten vormerken, Hinweise wie „nur direkt“ notieren.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Zurück ins Logprogramm</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Auf Wunsch exportiert es den Papier-QSL-Stand als ADIF, z. B. zum Abgleich in Nexus oder Log4OM.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Fehlt ein QSO im Log?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Verbindungen aus dem Papierlog lassen sich direkt beim Erfassen von Hand ergänzen.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Digitale QSL-Karte</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Lieber per E-Mail? Mit eigener Vorderseite als PDF oder JPG erstellen – die Papierwege bleiben trotzdem offen.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Umschläge &amp; Adressetiketten für Direkt-Karten</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Anschrift aus dem Log übernommen und anpassbar – als Umschlag (C6, DL, C5) oder wie bisher auf denselben Etikettenbögen gedruckt.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Statistik nach Monaten</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Wie viele Karten gingen im November raus, wie viele kamen rein? Pro Monat aufgeteilt nach Büro, direkt und digital.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Direktversand gegenprüfen</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Ein Filter zeigt alle Direkt-Karten. Am Stapel abhaken, was da ist – so fehlt keine Karte im Umschlag.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Top 10 der weitesten Karten</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Wer hat dir aus der größten Entfernung eine Karte geschickt? Die Liste aktualisiert sich von selbst.</p></div>
+        <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:16px;font-weight:600">Alles bleibt bei dir</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Keine Cloud, kein Konto. Deine Daten liegen auf deinem Computer – mit automatischen Sicherungen.</p></div>
+      </div>
+      <img src="img/suche.jpg" width="1280" height="800" alt="Bildschirm „Rufzeichen suchen“ mit allen Verbindungen zu einer Station und ihrem Papier-QSL-Stand" style="width:100%;display:block;border-radius:12px;border:1px solid #dfe3e8;box-shadow:0 18px 50px rgba(31,41,51,.10)">
+    </div>
+  </section>
+
+  <section id="beta" style="max-width:1120px;margin:0 auto;padding:72px 24px">
+    <div style="background:#1f5499;color:#ffffff;border-radius:16px;padding:44px 40px;display:flex;gap:40px;flex-wrap:wrap">
+      <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px;min-width:0">
+        <span style="align-self:flex-start;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#1f5499;background:#ffffff;border-radius:999px;padding:4px 12px">BETA-TESTER GESUCHT</span>
+        <h2 style="font-size:34px;font-weight:700;line-height:1.15;letter-spacing:-.01em">Hilf mit, den QSL-Kartenhelfer rund zu machen.</h2>
+        <p style="font-size:16px;line-height:1.65;color:#dbe7f6">Bevor das Programm an alle Mitglieder geht, soll es im echten Funkalltag zeigen, was es kann. Dafür suche ich ein paar OMs und YLs aus dem OV S55, die es ausprobieren und ehrlich sagen, was hakt.</p>
+        <a href="mailto:da6nel@darc.de?subject=Beta-Tester%20QSL-Kartenhelfer&amp;body=Hallo%20Daniel%2C%0A%0Aich%20m%C3%B6chte%20den%20QSL-Kartenhelfer%20testen.%0A%0ARufzeichen%3A%20%0AName%3A%20%0AComputer%20(Windows%20%2F%20Mac%20%2F%20Linux)%3A%20%0ALogprogramm%3A%20%0A%0A73" style="align-self:flex-start;display:inline-flex;align-items:center;min-height:50px;padding:0 26px;background:#ffffff;color:#1f5499;border-radius:8px;text-decoration:none;font-weight:600;font-size:15.5px;margin-top:6px">Per E-Mail melden – da6nel@darc.de</a>
+        <p style="font-size:13px;color:#b9cde8">Bitte Rufzeichen, Name, Betriebssystem (Windows, Mac oder Linux) und dein Logprogramm angeben.</p>
+        <p style="font-size:14.5px;color:#ffffff;margin-top:6px">Schon dabei und Lizenzschlüssel erhalten? <a href="https://github.com/da6nel/qsl-kartenhelfer/releases/latest" style="color:#ffffff;font-weight:600">Hier geht’s zum Download →</a></p>
+      </div>
+      <div style="flex:1 1 320px;display:flex;flex-direction:column;gap:22px;min-width:0">
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <h3 style="font-size:15px;font-weight:600;color:#ffffff">Du passt, wenn du …</h3>
+          <ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.75;color:#dbe7f6">
+            <li>Mitglied im OV S55 bist,</li>
+            <li>Papier-QSL-Karten verschickst oder bekommst,</li>
+            <li>Windows, Mac oder Linux nutzt,</li>
+            <li>ein Logprogramm mit ADIF-Export hast,</li>
+            <li>Lust auf kurze Rückmeldungen hast.</li>
+          </ul>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <h3 style="font-size:15px;font-weight:600;color:#ffffff">Du bekommst</h3>
+          <ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.75;color:#dbe7f6">
+            <li>das Programm vor allen anderen,</li>
+            <li>deinen persönlichen Lizenzschlüssel – kostenlos,</li>
+            <li>direkten Einfluss auf die nächste Version.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kosten" aria-label="Kosten und Ausblick" style="max-width:1120px;margin:0 auto;padding:0 24px 56px">
+    <div style="background:#ffffff;border:1px solid #e6e9ee;border-radius:16px;padding:32px 36px;display:flex;gap:24px 48px;flex-wrap:wrap">
+      <div style="flex:1 1 280px;display:flex;flex-direction:column;gap:10px;min-width:0">
+        <span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#2f6fbf">KOSTEN &amp; AUSBLICK</span>
+        <h2 style="font-size:26px;font-weight:700;letter-spacing:-.01em">Für den OV S55 bleibt es kostenlos</h2>
+        <p style="font-size:15px;line-height:1.65;color:#4a5561">Der QSL-Kartenhelfer ist ein Projekt von Funkamateuren für Funkamateure – entstanden im Ortsverband Freiberg.</p>
+      </div>
+      <ul style="flex:2 1 460px;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;font-size:14.5px;line-height:1.6;color:#4a5561"><li style="display:flex;gap:12px;align-items:flex-start"><span style="flex:0 0 auto;width:26px;height:26px;border-radius:999px;background:#e6f4ea;color:#1b7a3a;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:13px">✓</span><span><b style="color:#1f2933">Für den OV S55 kostenlos – auch in Zukunft</b><br>Für Mitglieder des Ortsverbands Freiberg (S55) ist der QSL-Kartenhelfer kostenlos. Das gilt auch für alle künftigen Versionen.</span></li><li style="display:flex;gap:12px;align-items:flex-start"><span style="flex:0 0 auto;width:26px;height:26px;border-radius:999px;background:#eef3fa;color:#1f5499;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:13px">→</span><span><b style="color:#1f2933">Weitere Ortsverbände: in Prüfung</b><br>Eine Veröffentlichung für andere Ortsverbände wird derzeit geprüft. Dafür könnte künftig ein Beitrag anfallen – ausschließlich, um Kosten wie den Webspace zu decken und das Projekt kostenneutral zu halten.</span></li><li style="display:flex;gap:12px;align-items:flex-start"><span style="flex:0 0 auto;width:26px;height:26px;border-radius:999px;background:#fff4e0;color:#8a4b00;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:13px">€</span><span><b style="color:#1f2933">Kein kommerzielles Ziel</b><br>Mit dem QSL-Kartenhelfer wird grundsätzlich kein Gewinn angestrebt.</span></li><li style="display:flex;gap:12px;align-items:flex-start"><span style="flex:0 0 auto;width:26px;height:26px;border-radius:999px;background:#f1eefa;color:#5b3fa0;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:13px">β</span><span><b style="color:#1f2933">Nach der Beta-Phase</b><br>Sobald die Beta-Phase abgeschlossen ist, wird eine breitere Verbreitung geprüft – gegebenenfalls über den DARC.</span></li></ul>
+    </div>
+  </section>
+
+  <section aria-label="Ausführliche Anleitung" style="max-width:1120px;margin:0 auto;padding:0 24px 56px">
+    <div style="background:#ffffff;border:1px solid #e6e9ee;border-radius:16px;padding:32px 36px;display:flex;gap:24px 40px;align-items:center;flex-wrap:wrap">
+      <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:10px;min-width:0">
+        <span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#2f6fbf">FÜR FORTGESCHRITTENE</span>
+        <h2 style="font-size:26px;font-weight:700;letter-spacing:-.01em">Jeder Bildschirm im Detail</h2>
+        <p style="font-size:15px;line-height:1.65;color:#4a5561">Installation auf Windows, Mac und Linux, Freischalten mit dem Lizenzschlüssel, Startseite, Eingang und Postausgang, Etikettendruck, digitale Karte in 3 Schritten, Statistik, Direktversand gegenprüfen, Einstellungen, Korrekturen, Export und Sicherungen – Schritt für Schritt mit Bildern.</p>
+      </div>
+      <a href="anleitung.html" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:#2f6fbf;color:#ffffff;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px">Zur ausführlichen Anleitung</a>
+    </div>
+  </section>
+
+  <section id="fragen" style="max-width:1120px;margin:0 auto;padding:0 24px 72px;display:flex;flex-direction:column;gap:24px">
+    <h2 style="font-size:28px;font-weight:700;letter-spacing:-.01em">Häufige Fragen</h2>
+    <div style="display:flex;gap:18px;flex-wrap:wrap">
+      <div style="flex:1 1 300px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:600">Was kostet der QSL-Kartenhelfer?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Für Mitglieder des Ortsverbands Freiberg (S55) nichts – und das bleibt auch bei künftigen Versionen so. Mehr dazu unter <a href="#kosten" style="color:#2f6fbf">Kosten &amp; Ausblick</a>.</p></div>
+      <div style="flex:1 1 300px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:600">Wozu brauche ich einen Lizenzschlüssel?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Das Programm wird mit einem persönlichen Schlüssel für dein eigenes Rufzeichen freigeschaltet. Den bekommst du kostenlos bei DA6NEL. Es arbeitet dann nur für dieses registrierte Rufzeichen und lässt sich deshalb nicht weitergeben.</p></div>
+      <div style="flex:1 1 300px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:600">Und wenn ich den Schlüssel verliere?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Kein Problem: Einfach bei DA6NEL melden – du bekommst ihn kostenlos erneut zugeschickt, etwa für einen neuen Computer.</p></div>
+      <div style="flex:1 1 300px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:600">Verändert das Programm mein Logbuch?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Nein. Die ADIF-Datei wird nur gelesen. Deine QSL-Einträge stehen in einer eigenen Datei.</p></div>
+      <div style="flex:1 1 300px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:600">Welches Logprogramm brauche ich?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Jedes, das eine ADIF-Datei erzeugen kann – selbstverständlich auch HamOffice, außerdem Nexus, Log4OM, WSJT-X und viele mehr.</p></div>
+      <div style="flex:1 1 300px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:600">Läuft es auch unter Linux?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Ja. Für Ubuntu, Debian und Linux Mint empfehlen wir das Installationspaket (.deb) mit Eintrag im Startmenü – es braucht kein FUSE. Für andere Distributionen gibt es eine AppImage; sie <b>benötigt FUSE 2</b> (z. B. <code>sudo apt install libfuse2</code> bzw. <code>libfuse2t64</code> ab Ubuntu 24.04). <a href="anleitung.html#linux-fuse" style="color:#2f6fbf">Alle Befehle</a>. Dein Lizenzschlüssel gilt auf allen Systemen.</p></div>
+      <div style="flex:1 1 300px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:600">Wie installiere ich ein Update?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Neue Version von der Download-Seite laden und genauso installieren wie beim ersten Mal – den alten Programmordner bzw. die App ersetzen. Lizenz und QSL-Einträge bleiben erhalten. Am Mac die zwei Terminal-Zeilen bei jeder Version erneut eingeben. Schritt für Schritt in der <a href="anleitung.html#update">Anleitung</a>.</p></div>
+      <div style="flex:1 1 300px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:600">Brauche ich Internet?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Nein. Das Programm läuft komplett auf deinem Computer, auch die Freischaltung.</p></div>
+      <div style="flex:1 1 300px;background:#ffffff;border:1px solid #e6e9ee;border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:600">Warum warnt Windows oder macOS beim ersten Start?</h3><p style="font-size:14px;line-height:1.6;color:#4a5561">Das Programm ist nicht bei Microsoft oder Apple registriert. Unter Linux gibt es diese Warnung nicht. Wie du es trotzdem startest, steht Schritt für Schritt in der beiliegenden Anleitung.</p></div>
+    </div>
+  </section>
+
+  <footer style="background:#ffffff;border-top:1px solid #e6e9ee">
+    <div style="max-width:1120px;margin:0 auto;padding:24px;display:flex;gap:12px 28px;flex-wrap:wrap;align-items:center;font-size:13px;color:#5f6b7a">
+      <span style="font-weight:600;color:#1f2933">QSL-Kartenhelfer</span>
+      <span>© Daniel Gappel, DA6NEL – alle Rechte vorbehalten</span>
+      <span>Kostenlos für Mitglieder des DARC-Ortsverbands Freiberg (S55)</span>
+      <div style="flex:1"></div>
+      <a href="anleitung.html">Anleitung</a>
+      <a href="https://github.com/da6nel/qsl-kartenhelfer/releases/latest">Download</a>
+      <a href="https://da6nel.darc.de/impressum.html">Impressum</a>
+      <a href="https://da6nel.darc.de/datenschutz.html">Datenschutz</a>
+      <a href="https://da6nel.darc.de">da6nel.darc.de</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

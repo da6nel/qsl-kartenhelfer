@@ -1,0 +1,13 @@
+# Öffentliches Repository: NIE Quellcode, Generator oder Schlüssel hier ablegen
+*Lizenz-Generator*
+*generator*
+*seed*
+*.key
+*.pem
+*.js.map
+node_modules/
+src/
+programm/
+werkzeuge/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,359 @@
+QSL-KARTENHELFER 1.4.5
+Papier-QSL-Karten verwalten und Etiketten drucken
+© Daniel Gappel, DA6NEL – alle Rechte vorbehalten.
+Nur für Mitglieder des DARC-Ortsverbands S55. Weitergabe nicht gestattet.
+====================================================================
+
+
+NEU IN VERSION 1.4.5 (30.11.2026)
+   – KARTEN SELBST DRUCKEN: neue Einstellung „Einzug in den Drucker“ unter
+     „Papier & Drucker“. Wer die Karte längs (hochkant) einlegen muss, z. B.
+     wegen Papierstau, wählt „Hochkant, nach rechts gedreht“ oder „Hochkant,
+     nach links gedreht“. Die PDF hat dann das Hochformat 90 × 140 mm
+     (Postkarte A6: 105 × 148 mm), Vorder- und Rückseite sind passend
+     gedreht. Die Testseite liegt ebenfalls hochkant – damit lässt sich die
+     richtige Drehrichtung mit einem Probedruck auf Normalpapier finden.
+     Der A4-Bogen bleibt unverändert.
+   – Enthält den Linux-Fenster-Fix aus 1.4.4.
+   Update: siehe Punkt 4a – Lizenz und Daten bleiben erhalten.
+
+NEU IN VERSION 1.4.4 (30.11.2026)
+   – LINUX unter Wayland (z. B. KDE): Beim ersten Start blieb das Fenster
+     unsichtbar – man musste ein zweites Mal starten. Das Fenster erscheint
+     jetzt sofort.
+   – Für Windows und Mac keine Änderung (nur eine zusätzliche Absicherung).
+   Update: siehe Punkt 4a – Lizenz und Daten bleiben erhalten.
+
+NEU IN VERSION 1.4.3 (30.11.2026)
+   – LINUX, AppImage: Unter Wayland brach der Start seit 1.3.2 mit der Meldung
+     „…FUSE… you might still be able to extract the contents of this
+     AppImage…“ ab – auch wenn FUSE 2 installiert ist. Ursache war ein
+     automatischer Neustart des Programms, bei dem sich die AppImage nicht
+     erneut einhängen ließ. Die AppImage startet jetzt wieder direkt wie
+     bis 1.3.0. Der Schutz gegen Hänger beim Beenden bleibt aktiv.
+   – Für Windows, Mac und das .deb-Paket keine Änderung.
+   Update: siehe Punkt 4a – Lizenz und Daten bleiben erhalten.
+
+NEU IN VERSION 1.4.2 (29.11.2026)
+   – STATISTIK: In der Monatsübersicht lassen sich Ausgang und Eingang (oder
+     ein einzelner Weg wie „Papier · per Büro“) anklicken – darunter steht,
+     an wen du in diesem Monat Karten verschickt bzw. von wem du welche
+     erhalten hast, mit Datum und Weg. „im Logbuch zeigen“ springt zur Station.
+   – STATISTIK: neu die Top 10 der weitesten Papierkarten (immer sichtbar).
+   – STARTSEITE: Hinweis, dass immer dein Logbuch (ADIF-Datei) die Grundlage
+     ist – der QSL-Kartenhelfer ist kein Logprogramm. Mit Knopf
+     „Logbuch neu laden / andere Datei …“.
+   – LINUX: deutlicher Hinweis, dass die AppImage FUSE 2 braucht, mit den
+     Befehlen je Distribution (siehe 3a). Für Ubuntu, Debian und Linux Mint
+     ist das .deb-Paket die Empfehlung – es braucht kein FUSE.
+   Update: siehe Punkt 4a – Lizenz und Daten bleiben erhalten.
+
+NEU IN VERSION 1.4.1 (29.11.2026)
+   – Kartenrückseite wie die Karten des DARC QSL-Service: rechts oben zwei
+     gerahmte Felder „To Amateur Radio Station:“ (Empfängerrufzeichen) und
+     „Via:“ (QSL-Manager, sonst leer). Gilt für digitale Karte und
+     Selbstdruck. Sonst unverändert gegenüber 1.4.0.
+   Update: siehe Punkt 4a – Lizenz und Daten bleiben erhalten.
+
+NEU IN VERSION 1.4.0 (28.11.2026)
+   – KARTE NACH DARC-VORGABE: Empfängerrufzeichen jetzt rechts oben (mit
+     QSL-Manager), unten 10 mm frei für die Sortiercodierung des QSL-Büros.
+     Gilt für digitale Karte, Selbstdruck und QSO-Etiketten (Etikett rechts
+     oben aufkleben, unten 1 cm frei lassen).
+   – KARTEN SELBST DRUCKEN (Postausgang › „… oder selbst drucken“): nur die
+     Rückseite auf deine vorgedruckten Karten oder die ganze Karte; A4 mit
+     3 Karten und Schnittmarken, Einzelkarte 140 × 90 mm oder A6; Versatz
+     und Testseite. Matter Karton 170–220 g/m², kein Hochglanz.
+   – DIREKTVERSAND (Postausgang › „2 · Direktversand“): Umschläge C6/DL/C5
+     drucken (Absender, Rufzeichen groß, auf Wunsch Rückumschlag), Beilagen
+     notieren (Rückumschlag, IRC, $), Adressetiketten wie bisher.
+   – BÜRO-SENDUNG IM EINGANG: ganzen Stapel vom QSL-Büro auf einmal
+     erfassen – Rufzeichen-Liste eintippen oder einfügen, das Programm prüft
+     sofort (✓ passt · ? auswählen · ! fehlt im Log · = schon erhalten).
+   – ETIKETTEN IN BÜRO-SORTIERUNG (freiwillig): Ausland nach Präfix A–Z,
+     Deutschland dahinter, mit DOK nach Distrikt; Kontrollliste als letzte
+     Seite. DOK aus dem Logbuch (DARC_DOK), von der Karte oder von Hand.
+   – DIGITALE KARTE DIREKT VERSENDEN (Einstellungen › Digitale Karte):
+     wahlweise wie bisher über dein Mailprogramm oder direkt aus dem
+     Programm (SMTP). Für DARC-Postfächer (…@darc.de) sind die
+     DARC-Einstellungen fest eingetragen. Freiwillig: Kopie im Ordner
+     „Gesendet“ (IMAP). „Verbindung testen“ schickt eine Testmail.
+     Das Passwort liegt verschlüsselt im Schlüsselbund des Systems.
+   – SPEICHERORT der fertigen Karten frei wählbar (oder jedes Mal fragen).
+   – ZUSÄTZLICHE SICHERUNG auf USB-Stick oder Cloud-Ordner (beim Beenden,
+     täglich oder von Hand). Fehlt der Stick, wird nachgeholt. Wiederher-
+     stellen aus einer Sicherungsdatei – auch für den Umzug auf einen neuen
+     Computer.
+   – FEHLERBERICHT per Klick (Einstellungen › Datensicherung & Hilfe):
+     stellt Version, System und Start-Protokoll zusammen – ohne QSL-Daten,
+     Adressen, Passwörter oder Lizenzschlüssel.
+   – RUFZEICHEN SUCHEN: „× Feld leeren“ (oder Esc) leert Rufzeichen und Liste,
+     auch beim Löschen von Hand. Neu „bearbeiten“ je Verbindung: Weg seiner
+     Karte (Büro/Direkt/digital) und Datum ändern, DOK und Notiz eintragen.
+   – Unter fast jedem Eingabefeld eine kurze Erklärung.
+   Update: siehe Punkt 4a – Lizenz und Daten bleiben erhalten.
+
+NEU IN VERSION 1.3.3 (28.11.2026)
+   – Linux, nur AppImage: Unter Wayland meldete 1.3.2 beim Start
+     „Cannot mount AppImage, please check your FUSE setup“. Der automatische
+     Neustart mit X11-Anzeige hat die Umgebung der alten AppImage vererbt.
+     Behoben. .deb, Windows und Mac: keine Änderung.
+
+NEU IN VERSION 1.3.2 (28.11.2026)
+   – Linux: Das Programm lief nach dem Beenden manchmal unsichtbar weiter
+     (vor allem unter Wayland) und blockierte jeden neuen Start. Jetzt:
+       · Unter Wayland läuft die Anzeige über XWayland (X11) – der
+         Wayland-Modus von Electron hängt auf manchen Systemen beim Beenden.
+       · Hängt das Programm beim Beenden trotzdem, wird es nach 6 Sekunden
+         von außen beendet – auch wenn es komplett eingefroren ist.
+       · Hängt noch eine alte Instanz, übernimmt ein neuer Start nach
+         spätestens etwa 20 Sekunden und öffnet das Fenster.
+       · Start-Protokoll für die Fehlersuche:
+         ~/.config/QSL-Kartenhelfer/start-protokoll.txt
+   Windows und Mac: keine Änderung gegenüber 1.3.1.
+
+NEU IN VERSION 1.3.1 (28.11.2026)
+   – Behoben: Unter Linux konnte das Programm nach dem Beenden manchmal
+     nicht erneut gestartet werden, weil ein unsichtbarer Prozess im
+     Hintergrund weiterlief. Das Programm beendet sich jetzt sicher
+     (notfalls nach 4 Sekunden erzwungen), auch beim Abmelden.
+   – Das Programm läuft nur noch einmal gleichzeitig: Ein zweiter Start
+     holt das offene Fenster nach vorn, statt ein zweites zu öffnen.
+     Hängt ein alter Prozess, wird er beim nächsten Start beendet.
+   – Letzte Änderungen werden beim Schließen des Fensters noch gespeichert.
+   Gilt für Windows, Mac und Linux. Update: siehe Punkt 4a.
+
+NEU IN VERSION 1.3.0
+   – Neue Startseite im Arbeitsablauf: 1 Eingang → 2 Ausgang → 3 Statistik,
+     darunter das Logbuch (Rufzeichen suchen, Export fürs Logprogramm)
+   – STATISTIK (lila): verschickte und erhaltene Karten nach Monaten,
+     z. B. „November 2026 (65)“ – ein Klick klappt den Monat auf: Ausgang
+     und Eingang, jeweils Papier per Büro, Papier direkt und Digital.
+     Übersicht auch als PDF.
+   – „Rufzeichen suchen“: neuer Filter Versandweg (Büro, direkt, digital)
+     und Status (noch im Postausgang / schon verschickt). Bei „Papier ·
+     direkt“ hakst du am Kartenstapel ab, welche Karte bereitliegt –
+     mit Prüfliste zum Ausdrucken.
+   – Einstellungen mit Reitern: Station (ADIF-Datei, Rufzeichen, Locator,
+     DOK, Anschrift …), Lizenz & Rufzeichen, Digitale Karte, Etiketten &
+     Druck, Datensicherung. Einstellungen stehen getrennt ganz unten in der
+     Seitenleiste.
+   Update von einer älteren Version: siehe Punkt 4a – Lizenz und Daten
+   bleiben erhalten.
+
+AUS VERSION 1.2.0
+   – Eingang und Ausgang klar getrennt, auch farblich:
+     grün = EINGANG „Karte erhalten“ (Büro, direkt oder digital per E-Mail)
+     blau = AUSGANG „Postausgang“ – pro Station Papier oder Digital wählen
+   – Digitale Karte in 3 Schritten: Verbindungen prüfen → Karte ansehen →
+     per E-Mail senden & abhaken, mehrere Stationen nacheinander
+   – „Karte verschicken …“ direkt aus „Rufzeichen suchen“
+   – Gestaltung der digitalen Karte jetzt unter Einstellungen
+   – Top 10 nur aus Papierkarten, kleiner dargestellt
+
+AUS VERSION 1.1.0
+   – Digitale QSL-Karte als PDF oder JPG (eigene Vorderseite, Rückseite
+     mit allen QSO-Daten, wahlweise Anschrift, Locator, CQ-/ITU-Zone)
+   – Adressetiketten für Direkt-Versand, Anschrift aus dem Log vorbelegt
+   – Top 10 der weitesten erhaltenen Karten in der Seitenleiste
+   – „Lizenz & Rufzeichen“: neuen Schlüssel eingeben und prüfen
+   – „Rufzeichen suchen“ zeigt ohne Eingabe die neuesten Verbindungen
+   – Ansicht springt beim Ändern von „Via“ nicht mehr nach oben
+   Update: einfach über die alte Version installieren – Lizenz und
+   Daten bleiben erhalten.
+
+
+1. WELCHE DATEI BRAUCHE ICH?
+
+   Windows 10/11 ................ QSL-Kartenhelfer-1.4.5-win-x64.zip
+   Mac mit Apple-Chip (M1–M4) ... QSL-Kartenhelfer-1.4.5-mac-arm64.zip
+   Mac mit Intel-Prozessor ...... QSL-Kartenhelfer-1.4.5-mac-x64.zip
+   Ubuntu, Debian, Mint ......... QSL-Kartenhelfer-1.4.5-linux-amd64.deb
+                                  (EMPFOHLEN – braucht kein FUSE)
+   Linux, andere Distributionen . QSL-Kartenhelfer-1.4.5-linux-x86_64-AppImage.zip
+                                  (darin die .AppImage – erst entpacken;
+                                   BENÖTIGT FUSE 2, siehe 3a)
+
+   Welcher Mac? Apfel-Menü → „Über diesen Mac“. Steht dort „Chip Apple M…“,
+   nimm arm64, steht dort „Prozessor Intel“, nimm x64.
+
+
+2. INSTALLIEREN – WINDOWS
+
+   a) ZIP-Datei mit rechter Maustaste → „Alle extrahieren …“, z. B. nach
+      Dokumente\QSL-Kartenhelfer.
+   b) Im Ordner „QSL-Kartenhelfer.exe“ doppelklicken.
+   c) Beim ersten Start meldet Windows „Der Computer wurde durch Windows
+      geschützt“. Das liegt nur daran, dass das Programm nicht bei Microsoft
+      registriert ist. Klicke auf „Weitere Informationen“ → „Trotzdem ausführen“.
+   d) Tipp: Rechtsklick auf QSL-Kartenhelfer.exe → „An Start anheften“ oder
+      „Verknüpfung erstellen“ und auf den Desktop ziehen.
+
+   Wichtig: Den ganzen Ordner zusammenlassen – die .exe allein läuft nicht.
+
+
+3. INSTALLIEREN – MAC
+
+   a) ZIP-Datei doppelklicken (Safari entpackt sie meist schon selbst).
+   b) „QSL-Kartenhelfer“ in den Ordner „Programme“ ziehen.
+   c) Weil das Programm nicht bei Apple registriert ist, blockiert macOS es
+      beim ersten Start („beschädigt“ oder „kann nicht überprüft werden“).
+      So gibst du es einmalig frei:
+      – Programm „Terminal“ öffnen (Programme → Dienstprogramme).
+      – Diese zwei Zeilen nacheinander hineinkopieren, jeweils mit Enter:
+
+        xattr -cr /Applications/QSL-Kartenhelfer.app
+        codesign --force --deep --sign - /Applications/QSL-Kartenhelfer.app
+
+      – Danach startet das Programm ganz normal per Doppelklick.
+      Falls macOS trotzdem noch fragt: Systemeinstellungen → Datenschutz &
+      Sicherheit → ganz unten „Dennoch öffnen“.
+
+
+3a. INSTALLIEREN – LINUX
+
+   Variante A – Ubuntu, Debian, Linux Mint – EMPFOHLEN (braucht kein FUSE,
+   mit Startmenü-Eintrag):
+      Im Terminal im Download-Ordner:
+
+        sudo apt install ./QSL-Kartenhelfer-1.4.5-linux-amd64.deb
+
+      Danach steht „QSL-Kartenhelfer“ im Startmenü unter Zubehör.
+      Entfernen: sudo apt remove qsl-kartenhelfer
+
+   Variante B – AppImage für andere Distributionen (Fedora, openSUSE, Arch …)
+   – BENÖTIGT FUSE 2:
+      ZIP entpacken, Datei ausführbar machen und starten:
+
+        chmod +x QSL-Kartenhelfer-1.4.5-linux-x86_64.AppImage
+        ./QSL-Kartenhelfer-1.4.5-linux-x86_64.AppImage
+
+      Oder im Dateimanager: Rechtsklick → Eigenschaften → „Als Programm
+      ausführen“ erlauben, dann doppelklicken.
+
+   !!! AppImage startet nicht und meldet „…FUSE… you might still be able to
+   !!! extract the contents of this AppImage…“?
+   Ab Version 1.4.3 heißt das: Es fehlt die Bibliothek FUSE 2 (libfuse2).
+   (Bis 1.4.2 kam die Meldung unter Wayland auch bei installiertem FUSE –
+   das ist behoben.) Das ist kein Programmfehler –
+   Ubuntu ab 22.04 und Linux Mint 21/22 bringen sie nicht mehr mit.
+   Am einfachsten: Variante A (.deb) nehmen. Oder FUSE 2 nachinstallieren:
+
+        Ubuntu 22.04 · Mint 21 · Debian 12:  sudo apt install libfuse2
+        Ubuntu 24.04 und neuer · Mint 22:    sudo apt install libfuse2t64
+        Fedora:                              sudo dnf install fuse fuse-libs
+        openSUSE:                            sudo zypper install libfuse2
+        Arch / Manjaro:                      sudo pacman -S fuse2
+
+   Nur das Paket „libfuse2…“ installieren, NICHT das Paket „fuse“ unter
+   Ubuntu/Mint – das kann dort andere Pakete entfernen.
+   Notlösung ohne Installation:
+        ./QSL-Kartenhelfer-1.4.5-linux-x86_64.AppImage --appimage-extract-and-run
+
+   Startet das Programm nach dem Beenden nicht mehr (bis Version 1.3.1
+   möglich): Im Terminal einen hängenden Rest-Prozess beenden mit
+        pkill -f -i kartenhelfer
+   statt Linux neu zu starten. Ab 1.3.2 erledigt das Programm das selbst (AppImage: ab 1.3.3).
+   Tritt trotzdem ein Problem auf, bitte die Datei
+        ~/.config/QSL-Kartenhelfer/start-protokoll.txt
+   an da6nel@darc.de schicken. Wer unter Wayland unbedingt den nativen
+   Wayland-Modus möchte, startet mit:  QKH_WAYLAND=1 qsl-kartenhelfer
+
+
+   Linux-Tipp zur ADIF-Datei: Viele Logprogramme speichern in versteckten
+   Ordnern (Name beginnt mit einem Punkt). Im Dateiauswahl-Fenster blendest
+   du sie mit Strg+H ein. Du kannst den Pfad unter Einstellungen › Station auch direkt
+   eintippen, z. B. ~/.local/share/WSJT-X/wsjtx_log.adi, oder die Datei ins
+   Fenster ziehen.
+
+
+4. FREISCHALTEN
+
+   Beim ersten Start fragt das Programm nach Rufzeichen, Name und
+   Lizenzschlüssel. Den Schlüssel bekommst du von Daniel, DA6NEL, per E-Mail.
+   Noch keinen? Rufzeichen und Name eintragen und „Lizenz anfordern …“ klicken.
+   Der Schlüssel gilt nur für dein Rufzeichen und unbefristet.
+
+
+4a. UPDATE AUF EINE NEUE VERSION
+
+   Lizenz und alle QSL-Einträge bleiben erhalten – sie liegen getrennt vom
+   Programm (siehe Punkt 7). Vorher sicherheitshalber unter „Einstellungen“
+   → „Datensicherung“ auf „Jetzt sichern“ klicken und das Programm beenden.
+
+   Windows: Die neue ZIP-Datei entpacken und den alten Programmordner
+            QSL-Kartenhelfer damit ersetzen (alten Ordner löschen oder
+            überschreiben lassen). Eine vorhandene Verknüpfung oder das
+            Anheften an „Start“ ggf. neu anlegen.
+   Mac:     Programm mit ⌘ Q beenden, neue ZIP entpacken, die App in
+            „Programme“ ziehen und „Ersetzen“ wählen. Danach die zwei
+            Terminal-Zeilen aus Punkt 3 c) noch einmal eingeben – das ist
+            bei jeder neuen Version nötig.
+   Linux:   .deb – einfach erneut „sudo apt install ./…-linux-amd64.deb“
+            mit der neuen Datei; die alte Version wird ersetzt.
+            AppImage – die alte Datei durch die neue ersetzen und wieder
+            mit „chmod +x“ ausführbar machen.
+
+   Nach dem Start steht die neue Versionsnummer unten in der Fußzeile.
+
+
+5. SO ARBEITEST DU DAMIT
+
+   Start ........ Dein Arbeitsablauf auf einen Blick: Eingang, Ausgang,
+                  Statistik – darunter Rufzeichen suchen und Export.
+   Einstellungen  Reiter „Station“: ADIF-Datei aus deinem Logprogramm wählen
+                  (Nexus, Log4OM, WSJT-X …) und deine Stationsdaten
+                  eintragen. Die Logdatei wird nur gelesen, nie verändert.
+                  Bei jedem Programmstart wird sie automatisch neu eingelesen
+                  – exportiere also einfach regelmäßig dein Log in dieselbe
+                  Datei.
+   1 Eingang .... Karten vom Büro eintragen: Rufzeichen tippen, Enter,
+                  passende Verbindung anhaken, nochmal Enter. Fehlt die
+                  Verbindung im Log, kannst du sie von Hand ergänzen.
+   2 Ausgang .... Postausgang: pro Station Papier oder Digital wählen,
+                  Etiketten drucken, als verschickt abhaken.
+   3 Statistik .. Was in welchem Monat rein- und rausging.
+   Suchen ....... Alle Verbindungen mit einer Station, Einträge korrigieren,
+                  Karten vormerken, Notizen, Filter nach Versandweg und
+                  Gegenprüfen des Direktversands.
+   Export ....... Papier-QSL-Stand als ADIF für dein Logprogramm (freiwillig).
+
+
+6. ETIKETTEN RICHTIG DRUCKEN
+
+   – Passende Bögen: Avery Zweckform 3424 (105 × 48 mm, empfohlen),
+     3475 (70 × 36 mm) oder L7163 (99,1 × 38,1 mm).
+   – Das Programm erzeugt eine PDF-Datei und öffnet sie. Im Druckdialog
+     unbedingt „Tatsächliche Größe“ bzw. „100 %“ wählen, NICHT „An Seite
+     anpassen“.
+   – Erst einmal mit „Probedruck mit Rahmen“ auf normales Papier drucken
+     und gegen den Etikettenbogen halten. Verschoben? Dann bei „Versatz“
+     ein paar Millimeter eintragen.
+   – Angebrochener Bogen: „Beginnen bei Etikett Nr.“ – das Programm zählt
+     nach jedem Druck selbst weiter.
+
+
+7. DEINE DATEN UND SICHERUNGEN
+
+   Deine QSL-Einträge stehen getrennt vom Logbuch in einer eigenen Datei:
+     Windows: C:\Users\<Name>\AppData\Roaming\QSL-Kartenhelfer\
+     Mac:     ~/Library/Application Support/QSL-Kartenhelfer/
+     Linux:   ~/.config/QSL-Kartenhelfer/
+   (Unter „Einstellungen“ → „Datensicherung“ → „Ordner öffnen“ kommst du direkt hin.)
+
+   – Beim Neueinlesen der ADIF bleiben alle Einträge erhalten. Die Zuordnung
+     erfolgt über Rufzeichen, Datum, Uhrzeit (Minute) und Band.
+   – Ändert sich eine Verbindung im Log (z. B. falsches Band korrigiert)
+     oder wird sie gelöscht, bleibt dein Eintrag trotzdem stehen und ist
+     unter „Rufzeichen suchen“ → „nicht (mehr) im Log“ zu finden.
+   – Vor jedem Einlesen wird automatisch gesichert, die letzten 10
+     Sicherungen bleiben. Wiederherstellen unter „Einstellungen“ → „Datensicherung“.
+   – Neuer Computer: Programm installieren, freischalten und den Ordner
+     QSL-Kartenhelfer vom alten Computer an dieselbe Stelle kopieren.
+   – Neue Programmversion: einfach den Programmordner bzw. die App
+     ersetzen. Deine Daten bleiben, wo sie sind.
+
+
+8. FRAGEN, FEHLER, WÜNSCHE
+
+   Daniel Gappel, DA6NEL · da6nel@darc.de · https://da6nel.darc.de
