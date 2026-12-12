@@ -1,9 +1,22 @@
-QSL-KARTENHELFER 1.4.5
+QSL-KARTENHELFER 1.4.6
 Papier-QSL-Karten verwalten und Etiketten drucken
 © Daniel Gappel, DA6NEL – alle Rechte vorbehalten.
 Nur für Mitglieder des DARC-Ortsverbands S55. Weitergabe nicht gestattet.
 ====================================================================
 
+
+NEU IN VERSION 1.4.6 (12.12.2026)
+   – UPDATES IM PROGRAMM: Beim Start fragt der Kartenhelfer höchstens einmal
+     am Tag bei GitHub nach, ob es eine neue Version gibt (es werden keine
+     Daten von dir übertragen). Gibt es eine, erscheint auf der Startseite
+     ein Hinweis. „Was ist neu? · Herunterladen“ zeigt die Neuerungen und
+     lädt die passende Datei für deinen Computer in den Ordner Downloads.
+     Installiert wird erst, wenn du es selbst machst (siehe Punkt 4a).
+     Ein-/ausschalten und „Jetzt nach Updates suchen“: Einstellungen →
+     Datensicherung & Hilfe → Updates.
+   – DOWNLOAD jetzt über GitHub: https://github.com/da6nel/qsl-kartenhelfer
+   – HANDBUCH zum Ausdrucken (PDF) auf der Infoseite und bei jeder Version.
+   Update: siehe Punkt 4a – Lizenz und Daten bleiben erhalten.
 
 NEU IN VERSION 1.4.5 (30.11.2026)
    – KARTEN SELBST DRUCKEN: neue Einstellung „Einzug in den Drucker“ unter
@@ -165,12 +178,12 @@ AUS VERSION 1.1.0
 
 1. WELCHE DATEI BRAUCHE ICH?
 
-   Windows 10/11 ................ QSL-Kartenhelfer-1.4.5-win-x64.zip
-   Mac mit Apple-Chip (M1–M4) ... QSL-Kartenhelfer-1.4.5-mac-arm64.zip
-   Mac mit Intel-Prozessor ...... QSL-Kartenhelfer-1.4.5-mac-x64.zip
-   Ubuntu, Debian, Mint ......... QSL-Kartenhelfer-1.4.5-linux-amd64.deb
+   Windows 10/11 ................ QSL-Kartenhelfer-1.4.6-win-x64.zip
+   Mac mit Apple-Chip (M1–M4) ... QSL-Kartenhelfer-1.4.6-mac-arm64.zip
+   Mac mit Intel-Prozessor ...... QSL-Kartenhelfer-1.4.6-mac-x64.zip
+   Ubuntu, Debian, Mint ......... QSL-Kartenhelfer-1.4.6-linux-amd64.deb
                                   (EMPFOHLEN – braucht kein FUSE)
-   Linux, andere Distributionen . QSL-Kartenhelfer-1.4.5-linux-x86_64-AppImage.zip
+   Linux, andere Distributionen . QSL-Kartenhelfer-1.4.6-linux-x86_64-AppImage.zip
                                   (darin die .AppImage – erst entpacken;
                                    BENÖTIGT FUSE 2, siehe 3a)
 
@@ -216,7 +229,7 @@ AUS VERSION 1.1.0
    mit Startmenü-Eintrag):
       Im Terminal im Download-Ordner:
 
-        sudo apt install ./QSL-Kartenhelfer-1.4.5-linux-amd64.deb
+        sudo apt install ./QSL-Kartenhelfer-1.4.6-linux-amd64.deb
 
       Danach steht „QSL-Kartenhelfer“ im Startmenü unter Zubehör.
       Entfernen: sudo apt remove qsl-kartenhelfer
@@ -225,8 +238,8 @@ AUS VERSION 1.1.0
    – BENÖTIGT FUSE 2:
       ZIP entpacken, Datei ausführbar machen und starten:
 
-        chmod +x QSL-Kartenhelfer-1.4.5-linux-x86_64.AppImage
-        ./QSL-Kartenhelfer-1.4.5-linux-x86_64.AppImage
+        chmod +x QSL-Kartenhelfer-1.4.6-linux-x86_64.AppImage
+        ./QSL-Kartenhelfer-1.4.6-linux-x86_64.AppImage
 
       Oder im Dateimanager: Rechtsklick → Eigenschaften → „Als Programm
       ausführen“ erlauben, dann doppelklicken.
@@ -248,7 +261,7 @@ AUS VERSION 1.1.0
    Nur das Paket „libfuse2…“ installieren, NICHT das Paket „fuse“ unter
    Ubuntu/Mint – das kann dort andere Pakete entfernen.
    Notlösung ohne Installation:
-        ./QSL-Kartenhelfer-1.4.5-linux-x86_64.AppImage --appimage-extract-and-run
+        ./QSL-Kartenhelfer-1.4.6-linux-x86_64.AppImage --appimage-extract-and-run
 
    Startet das Programm nach dem Beenden nicht mehr (bis Version 1.3.1
    möglich): Im Terminal einen hängenden Rest-Prozess beenden mit
@@ -276,6 +289,10 @@ AUS VERSION 1.1.0
 
 
 4a. UPDATE AUF EINE NEUE VERSION
+
+   Ab Version 1.4.6 meldet das Programm neue Versionen selbst und lädt die
+   passende Datei herunter. Alle Versionen gibt es auch hier:
+   https://github.com/da6nel/qsl-kartenhelfer/releases
 
    Lizenz und alle QSL-Einträge bleiben erhalten – sie liegen getrennt vom
    Programm (siehe Punkt 7). Vorher sicherheitshalber unter „Einstellungen“
@@ -356,4 +373,6 @@ AUS VERSION 1.1.0
 
 8. FRAGEN, FEHLER, WÜNSCHE
 
-   Daniel Gappel, DA6NEL · da6nel@darc.de · https://da6nel.darc.de
+   Daniel Gappel, DA6NEL · da6nel@darc.de
+   Infoseite und Handbuch: https://da6nel.github.io/qsl-kartenhelfer/
+   Download: https://github.com/da6nel/qsl-kartenhelfer/releases
